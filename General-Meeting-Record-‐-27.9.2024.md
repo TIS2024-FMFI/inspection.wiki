@@ -2,7 +2,7 @@
 Martin D, Richard M, Liliia O, Rudyi H
 
 ## Agenda
-- [x]  [Decide on roles in the team.](#discussion-summary:)
+- [x]  [Decide on roles in the team.](#discussion-summary)
 - [x]  Prepare questions for the client.
 - [ ]  Consider the areas we can contribute to the project.
 - [x]  Complete the assignment by October 1st.
