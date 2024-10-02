@@ -7,7 +7,7 @@ During the meeting, we went over the main topics on the agenda and outlined the 
 ## Agenda
 - [x]  [Decide on roles in the team.](#roles)
 - [x]  [Prepare questions for the client.](#questions)
-- [ ]  [Consider the areas we can contribute to the project.](#contribution)
+- [X]  [Consider the areas we can contribute to the project.](#contribution)
 - [x]  [Complete the assignment by October 1st.](#assignment)
 - [x]  [Arrange regular meetings.](#meetings)
 - [x]  [Align on the necessary software tools.](#software-tools)
