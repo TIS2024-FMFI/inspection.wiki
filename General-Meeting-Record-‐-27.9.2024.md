@@ -1,7 +1,7 @@
 
 
 # Summary:
-**Present:** Martin D, Richard M, Liliia O, Rudyi H 
+**Present:** Martin D, Richard M, Liliia O, Rudyi H __
 During the meeting, we went over the main topics on the agenda and outlined the next steps for the project.
 
 
