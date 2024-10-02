@@ -3,7 +3,7 @@
 During the meeting, we met with the client to discuss the project and it's requirements.
 
 # Agenda
-- [x]  [Decide on roles in the team.](#description)
+- [x]  [Project description.](#description)
 - [x]  [Prepare questions for the client.](#questions)
 - [X]  [Consider the areas we can contribute to the project.](#contribution)
 - [x]  [Complete the assignment by October 1st.](#assignment)
