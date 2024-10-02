@@ -12,7 +12,7 @@ During the meeting, we reviewed the key points and discussed the next steps for 
 - [x]  [Arrange regular meetings.](#meetings)
 - [x]  [Align on the necessary software tools.](#software-tools)
 
-# Agenda points
+# Agenda Items
 
 ### Roles:
 * **Communication**: Martin D.
