@@ -16,8 +16,8 @@ During the meeting, we reviewed the key points and discussed the next steps for 
 ### Roles:
 * **Communication**: Martin D.
 * **Documentation**: Richard M.
-* **Implementation**: Rudyi H.
-* **Work Coordination**: Liliia O.
+* **Implementation**: Liliia O.
+* **Work Coordination**: Rudyi H.
 
 ...
 
