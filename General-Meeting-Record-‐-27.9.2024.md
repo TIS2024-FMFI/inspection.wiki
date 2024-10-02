@@ -21,9 +21,8 @@ During the meeting, we reviewed the key points and discussed the next steps for 
 * **Work Coordination**: Rudyi H.
 
 ### Questions:
-* Which programming languages will be used for the project?
+* What programming languages, tools, and technologies will be used for development and collaboration in the project?
 * What are the main objectives and goals of the project?
-* What tools and technologies will be utilized for development and collaboration?
 * How will team communication be organized and maintained throughout the project?
 
 ### Contributions:
