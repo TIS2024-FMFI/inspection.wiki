@@ -13,6 +13,10 @@ Martin D, Richard M, Liliia O, Rudyi H
 ### Discussion Summary:
 During the meeting, we reviewed the key points and discussed the next steps for the project.
 
+***
+
+# Agenda points
+
 ### Roles:
 * **Communication**: Martin D.
 * **Documentation**: Richard M.
