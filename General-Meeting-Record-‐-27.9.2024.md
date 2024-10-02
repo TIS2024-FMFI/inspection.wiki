@@ -1,6 +1,9 @@
 ### Present:
 Martin D, Richard M, Liliia O, Rudyi H
 
+### Discussion Summary:
+During the meeting, we reviewed the key points and discussed the next steps for the project.
+
 ## Agenda
 - [x]  [Decide on roles in the team.](#roles)
 - [x]  [Prepare questions for the client.](#questions)
@@ -8,12 +11,6 @@ Martin D, Richard M, Liliia O, Rudyi H
 - [x]  [Complete the assignment by October 1st.](#assignment)
 - [x]  [Arrange regular meetings.](#meetings)
 - [x]  [Align on the necessary software tools.](#software-tools)
-
-
-### Discussion Summary:
-During the meeting, we reviewed the key points and discussed the next steps for the project.
-
-***
 
 # Agenda points
 
