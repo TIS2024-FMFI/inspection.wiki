@@ -2,8 +2,7 @@
 
 # Summary:
 During the meeting, we went over the main topics on the agenda and outlined the next steps for the project.
-### Present:
-Martin D, Richard M, Liliia O, Rudyi H
+**Present:** Martin D, Richard M, Liliia O, Rudyi H
 
 # Agenda
 - [x]  [Decide on roles in the team.](#roles)
