@@ -4,7 +4,7 @@ Martin D, Richard M, Liliia O, Rudyi H
 ## Agenda
 - [x]  Decide on roles in the team.
 - [ ]  Prepare questions for the client.
-- [ ]  Consider the areas we can contribute to the project.
+- [x]  Consider the areas we can contribute to the project.
 - [ ]  Complete the assignment by October 1st.
 - [ ]  Arrange regular meetings.
 - [ ]  Align on the necessary software tools.
