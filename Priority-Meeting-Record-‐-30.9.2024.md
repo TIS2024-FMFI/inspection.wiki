@@ -15,6 +15,9 @@ During the meeting, we met with the client to discuss the project and it's requi
 ### Roles:
 
 ### Questions:
+* What programming languages, tools, and technologies will be used for development and collaboration in the project?
+* What are the main objectives and goals of the project?
+* How will communication be organized and maintained throughout the project?
 
 ### Contributions:
 
