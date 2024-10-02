@@ -23,7 +23,7 @@ During the meeting, we went over the main topics on the agenda and outlined the 
 ### Questions:
 * What programming languages, tools, and technologies will be used for development and collaboration in the project?
 * What are the main objectives and goals of the project?
-* How will team communication be organized and maintained throughout the project?
+* How will communication be organized and maintained throughout the project?
 
 ### Contributions:
 We will further discuss and explore potential areas for contribution in our upcoming meetings to ensure effective collaboration on the project.
