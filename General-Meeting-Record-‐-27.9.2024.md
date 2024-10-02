@@ -3,11 +3,11 @@ Martin D, Richard M, Liliia O, Rudyi H
 
 ## Agenda
 - [x]  Decide on roles in the team.
-- [x]  Prepare questions for the client.
-- [x]  Consider the areas we can contribute to the project.
-- [x]  Complete the assignment by October 1st.
-- [x]  Arrange regular meetings.
-- [x]  Align on the necessary software tools.
+- [ ]  Prepare questions for the client.
+- [ ]  Consider the areas we can contribute to the project.
+- [ ]  Complete the assignment by October 1st.
+- [ ]  Arrange regular meetings.
+- [ ]  Align on the necessary software tools.
 
 
 ### Discussion Summary:
