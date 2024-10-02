@@ -4,7 +4,7 @@ Martin D, Richard M, Liliia O, Rudyi H
 # Discussion Summary:
 During the meeting, we went over the main topics on the agenda and outlined the next steps for the project.
 
-## Agenda
+# Agenda
 - [x]  [Decide on roles in the team.](#roles)
 - [x]  [Prepare questions for the client.](#questions)
 - [X]  [Consider the areas we can contribute to the project.](#contribution)
@@ -12,7 +12,7 @@ During the meeting, we went over the main topics on the agenda and outlined the 
 - [x]  [Arrange regular meetings.](#meetings)
 - [x]  [Align on the necessary software tools.](#software-tools)
 
-# Agenda Items
+## Agenda Items
 
 ### Roles:
 * **Communication**: Martin D.
