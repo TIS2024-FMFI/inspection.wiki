@@ -6,7 +6,7 @@ During the meeting, we met with the client to discuss the project and it's requi
 - [x]  [Project description.](#project-description)
 - [x]  [Requirements.](#questions)
 - [X]  [Sources](#sources)
-- [x]  [Set up a way to comunicate.](#communication)
+- [x]  [Communication](#communication)
 
 ## Agenda Items
 
@@ -27,12 +27,11 @@ Web application that will allow scanning of QR codes that also works on mobile d
 - We decided that we will be using python, we will discuss more deeply in upcoming meetings
 - 
 ### Sources
-Database from which we will draw data.
-https://ec.europa.eu/safety-gate/#screen/home
+Database from which we will draw data. <br/>
+https://ec.europa.eu/safety-gate/#screen/home <br/>
 https://www.soi.sk/sk/Nebezpecne-vyrobky/Narodny-trh-SR.soi
 
 
-
 ### Communication 
-Communication will be through the Teams app.
+Communication with the client will be held through the Teams app.
 
