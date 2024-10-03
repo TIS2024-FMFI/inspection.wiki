@@ -23,7 +23,7 @@ The project is a web-based application that allows users to scan QR codes via mo
 Develop a web application with cross-device compatibility (desktop and mobile).
 Ensure responsive design and a user-friendly interface for a seamless experience on mobile devices.
 
-- ** QR Code Scanning:**  <br/>
+- **QR Code Scanning:**  <br/>
 Implement functionality for scanning QR codes using both desktop webcams and mobile phone cameras.
 Integrate appropriate libraries or APIs for real-time QR code detection and data extraction.
 
