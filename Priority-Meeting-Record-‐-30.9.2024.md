@@ -21,19 +21,13 @@ The project is a web-based application that allows users to scan QR codes via mo
 ### Requirements:
 - **Platform Development:**  <br/>
 Develop a web application with cross-device compatibility (desktop and mobile).
-Ensure responsive design and a user-friendly interface for a seamless experience on mobile devices.
 
 - **QR Code Scanning:**  <br/>
 Implement functionality for scanning QR codes using both desktop webcams and mobile phone cameras.
 Integrate appropriate libraries or APIs for real-time QR code detection and data extraction.
 
 - **Data Scraping and Integration:** <br/>
-Set up a data scraping service or integrate with an external API to retrieve up-to-date product information from relevant databases.
-Ensure the scraper/service is capable of handling large datasets and accurately matching product details.
-
-- **Defective Product Identification:**  <br/>
-Allow users to input product descriptions or images to check against the database for defective products.
-Implement machine learning or image recognition technologies to facilitate image-based product identification.
+Set up a data scraping service or integrate with an external API to retrieve product information from relevant databases.
 
 - **Technology Stack:**  <br/>
 Use Python as the primary programming language for the backend and data processing tasks.
