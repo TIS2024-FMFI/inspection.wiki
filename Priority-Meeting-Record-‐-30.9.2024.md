@@ -23,7 +23,7 @@ Implement functionality for scanning QR codes using both desktop webcams and mob
 Integrate appropriate libraries or APIs for real-time QR code detection and data extraction.
 
 - **Data Scraping and Integration:** <br/>
-Set up a data scraping service or integrate with an external API to retrieve product information from relevant databases.
+Set up a data scraping service or integrate with an external API to retrieve product information from relevant sites.
 
 - **Technology Stack:**  <br/>
 Use Python as the primary programming language for the backend and data processing tasks.
