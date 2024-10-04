@@ -11,11 +11,7 @@ During the meeting, we met with the client to clarify the project objectives and
 ## Agenda Items
 
 ### Project description:
-The project is a web-based application that allows users to scan QR codes via mobile or desktop devices to verify product details against a database of defective products. The verification process will be supported through the following methods:
-
-* Product description lookup.
-* QR code scanning.
-* Image recognition.
+The project is a web-based application that allows users to scan QR codes via mobile or desktop devices to verify product details against a scraped database of defective products. The verification process will be supported through QR code scanning.
 
 
 ### Requirements:
