@@ -35,7 +35,7 @@ We will further discuss and explore potential areas for contribution in our upco
 * Finally, we verified the repository on GitHub to ensure it was up to date with all necessary files before sharing the final product.
 
 ### Meetings:
-1. Mandatory - Monday, from 15:00 to 16:00 (Present) 
+1. Conditional - Monday, from 15:00 to 16:00 (Present) 
 2. Mandatory - Tuesday, after quiz (Present)
 3. Conditional - Thursday, from 12:00 to 13:30 (Online)
 4. Conditional - Friday, from 15:00 to 17:00 (Online)
