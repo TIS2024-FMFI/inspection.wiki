@@ -40,5 +40,7 @@ We will further discuss and explore potential areas for contribution in our upco
 3. Conditional - Thursday, from 12:00 to 13:30 (Online)
 4. Conditional - Friday, from 15:00 to 17:00 (Online)
 
+- By conditional we mean - if the meeting is needed it can be held during this time.
+
 ### Software tools:
 We’ve agreed to use Discord as our primary communication platform within the group and ensured that everyone is familiar with the basics of Git.
