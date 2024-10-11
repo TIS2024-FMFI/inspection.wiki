@@ -1,5 +1,6 @@
 # Summary:
 **Present:** Martin D, Richard M, Liliia O <br />
+**Present:** Richard M (reason: "Unknown")<br />
 During the meeting, we met with the client to clarify the project objectives and requirements.
 
 # Agenda
